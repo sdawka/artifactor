@@ -1,0 +1,28 @@
+{
+  "name": "artifactor-examples",
+  "version": "1.0.0",
+  "description": "Comprehensive examples for the Artifactor TypeScript NPM package",
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install && cd basic-usage && npm install && cd ../advanced && npm install && cd ../test-scripts && npm install",
+    "basic": "cd basic-usage && npm run dev",
+    "advanced:all": "cd advanced && npm run all",
+    "advanced:workflow": "cd advanced && npm run workflow",
+    "advanced:template": "cd advanced && npm run template",
+    "advanced:events": "cd advanced && npm run events",
+    "test:all": "cd test-scripts && npm run all",
+    "test:e2e": "cd test-scripts && npm run test",
+    "test:demo": "cd test-scripts && npm run demo",
+    "examples:all": "npm run basic && npm run advanced:all && npm run test:all",
+    "examples:quick": "npm run basic && npm run advanced:workflow && npm run test:e2e"
+  },
+  "dependencies": {
+    "artifactor": "file:.."
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

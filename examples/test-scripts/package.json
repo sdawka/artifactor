@@ -1,0 +1,24 @@
+{
+  "name": "artifactor-test-scripts",
+  "version": "1.0.0",
+  "description": "Test scripts and demos for Artifactor package",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "ts-node --esm end-to-end-test.ts",
+    "demo": "ts-node --esm mock-llm-demo.ts",
+    "test:verbose": "ts-node --esm end-to-end-test.ts --verbose",
+    "all": "npm run test && npm run demo"
+  },
+  "dependencies": {
+    "artifactor": "file:../.."
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

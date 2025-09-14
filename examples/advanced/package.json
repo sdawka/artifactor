@@ -1,0 +1,24 @@
+{
+  "name": "artifactor-advanced-examples",
+  "version": "1.0.0",
+  "description": "Advanced examples for Artifactor package",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "workflow": "ts-node --esm multi-artifact-workflow.ts",
+    "template": "ts-node --esm custom-template.ts",
+    "events": "ts-node --esm event-driven-app.ts",
+    "all": "npm run workflow && npm run template && npm run events"
+  },
+  "dependencies": {
+    "artifactor": "file:../.."
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

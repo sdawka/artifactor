@@ -1,0 +1,22 @@
+{
+  "name": "artifactor-basic-examples",
+  "version": "1.0.0",
+  "description": "Basic usage examples for Artifactor",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node --esm resume-generation.ts",
+    "resume": "node dist/resume-generation.js"
+  },
+  "dependencies": {
+    "artifactor": "file:../.."
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
